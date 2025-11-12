@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Travel Agency Page</title>
+    <meta 
+      name="description"
+      content="The one-stop travel agency. Everything you need in one place, for the vacation of your dreams"</>
+  </head>
+  <body>
+      <h1>Travel the World!</h1>
+    <p>This is your one stop shop, for everything travel related. Transportation, Flights, Hotels and more!</p>
+<h2>Packages</h2>
+<p>Whether you're craving a solo escape, planning a family adventure, or organizing a group getaway, our travel packages offer something for everyone. From private vacations tailored to your pace, to guided tours of iconic landmarks, and group experiences designed for connection and fun — we make it easy to explore the world your way. Discover famous destinations, hidden gems, and unforgettable moments, all with seamless booking and personalized service.</p>
+<ul> <li>
+<a href="https://www.freecodecamp.org/learn" target="_blank"></target> Group Travels</li></a>
+<li> <a href="https://www.freecodecamp.org/learn" target="_blank"></target> Private Tours</li></a>
+</ul>
+ <h2>Top Itineraries</h2>
+ <figure>
+   <a href="https://www.freecodecamp.org/learn" target="_blank"></target>
+   <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="Flavian Amphitheatre in Rome, Italy"></img></a>
+   <figcaption><strong>Rome, Italy:</strong> Roam through Rome and relive the roar of the Colosseum — where gladiators once made history!</figcaption></figure>
+   <figure>
+  <a href="https://www.freecodecamp.org/learn" target="_blank"></target>
+  <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="Snow-covered mountains in the Alps"></img></a>
+  <figcaption><strong>The Alps:</strong> Answer the call of the Alps — where every trail leads to wonder and every view steals your breath.</figcaption></figure>
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank"></target>
+  <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="View of the calm, blue Mediterranean Sea with rocky coastline"</img></a>
+  <figcaption><strong>The Mediterranean Sea:</strong> Dive into the Mediterranean — where sun-kissed shores, sapphire waves, and timeless charm await!</figcaption></figure>
+  </body></html>
